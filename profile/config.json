@@ -1,0 +1,40 @@
+{
+  "username": "Maxence-P-dev",
+  "name": "MAXENCE",
+  "role": "Étudiant en BTS SIO, je crée des applis Windows",
+  "location": "France",
+  "avatar": { "file": "avatar.png", "crop": { "left": 195, "top": 0, "width": 840, "height": 840 }, "fallback": ["11011", "10101", "11111", "10001", "01110"] },
+  "about": [
+    { "message": "Je cherche une alternance en développement (SLAM)", "date": "déc. 2026" },
+    { "message": "J'apprends JavaScript avec un tracker osu!", "date": "en ce moment" },
+    { "message": "EvoVerlay : les objectifs Twitch en direct dans OBS", "date": "oct. 2026" },
+    { "message": "Notes++ : mon premier projet public", "date": "oct. 2026" },
+    { "message": "Début du BTS SIO", "date": "sept. 2026" }
+  ],
+  "stack": [
+    { "name": "JavaScript", "icon": "siJavascript" },
+    { "name": "HTML", "icon": "siHtml5" },
+    { "name": "CSS", "icon": "siCss" },
+    { "name": "Node.js", "icon": "siNodedotjs" },
+    { "name": "Electron", "icon": "siElectron" },
+    { "name": "MySQL", "icon": "siMysql" },
+    { "name": "Git", "icon": "siGit" },
+    { "name": "Claude", "icon": "siClaude" }
+  ],
+  "projects": [
+    { "name": "notes-plus-plus", "description": "Cahier de cours pour Windows : dossiers, mise en forme riche, flashcards et export PDF.", "language": "JavaScript", "tags": ["étudiants", "windows"] },
+    { "name": "buildcraft", "description": "Atelier IA pour serveurs Minecraft Bedrock : il code, compile et teste tes plugins.", "language": "JavaScript", "tags": ["electron", "ia", "minecraft"] },
+    { "name": "relis", "description": "Un raccourci clavier pour corriger tes fautes de français dans toutes tes applis.", "language": "JavaScript", "tags": ["français", "windows"] },
+    { "name": "evoverlay", "description": "Barre d'objectif follows et subs Twitch à poser dans OBS, avec animations.", "language": "JavaScript", "tags": ["twitch", "obs"] }
+  ],
+  "links": [
+    { "label": "GitHub", "icon": "siGithub", "url": "https://github.com/Maxence-P-dev?tab=repositories" },
+    { "label": "LinkedIn", "icon": "linkedin", "url": "" },
+    { "label": "Portfolio", "icon": "globe", "url": "" },
+    { "label": "Email", "icon": "mail", "url": "" }
+  ],
+  "palette": {
+    "light": { "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "muted": "#7A5E5A", "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"] },
+    "dark": { "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "muted": "#A98F8B", "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"] }
+  }
+}
