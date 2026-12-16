@@ -1,7 +1,7 @@
 {
   "username": "Maxence-P-dev",
   "name": "MAXENCE",
-  "role": "Étudiant en BTS SIO, je crée des applis Windows",
+  "role": "Étudiant en BTS SIO",
   "location": "France",
   "avatar": { "file": "avatar.png", "crop": { "left": 195, "top": 0, "width": 840, "height": 840 }, "fallback": ["11011", "10101", "11111", "10001", "01110"] },
   "about": [

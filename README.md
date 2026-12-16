@@ -1,6 +1,6 @@
 <!-- Généré par profile/render.mjs : modifier profile/config.json, pas ce fichier -->
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="MAXENCE. Étudiant en BTS SIO, je crée des applis Windows. France"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="MAXENCE. Étudiant en BTS SIO. France"></picture>
 </p>
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="À propos. Je cherche une alternance en développement (SLAM) (déc. 2026). J'apprends JavaScript avec un tracker osu! (en ce moment). EvoVerlay : les objectifs Twitch en direct dans OBS (oct. 2026). Notes++ : mon premier projet public (oct. 2026). Début du BTS SIO (sept. 2026)"></picture>
