@@ -2,6 +2,7 @@ name: Profile cards
 on:
   schedule:
     - cron: "17 4 * * *"
+    - cron: "43 15 * * *" # second passage, si GitHub saute le premier
   workflow_dispatch:
   push:
     branches: [main]
