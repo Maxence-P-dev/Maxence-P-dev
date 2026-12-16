@@ -9,11 +9,11 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg?v=266c612e"><img src="profile/cards/stack-light.svg?v=e544da56" width="100%" alt="Stack : JavaScript, HTML, CSS, Node.js, Electron, MySQL, Git, Claude"></picture>
 </p>
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg?v=c0516d15"><img src="profile/cards/stats-light.svg?v=738753d6" width="49%" alt="Stats : 21 commits, 0 PR, 0 issues, 0 étoiles, 5 dépôts"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg?v=79e5f9cc"><img src="profile/cards/stats-light.svg?v=09d7e61e" width="49%" alt="Stats : 25 commits, 0 PR, 0 issues, 0 étoiles, 6 dépôts"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg?v=8f023021"><img src="profile/cards/languages-light.svg?v=571da71b" width="49%" alt="Langages : JavaScript 78 %, CSS 19 %, HTML 2 %, Autres moins de 1 %"></picture>
 </p>
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg?v=9ca5a20c"><img src="profile/cards/streak-light.svg?v=929af7ba" width="100%" alt="27 contributions sur un an, série en cours 0 jour, plus longue série 2 jours"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg?v=09d9673d"><img src="profile/cards/streak-light.svg?v=c4e65b2b" width="100%" alt="32 contributions sur un an, série en cours 2 jours, plus longue série 2 jours"></picture>
 </p>
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg?v=e2eb7060"><img src="profile/cards/projects-light.svg?v=ffecbe83" width="100%" alt="Projets"></picture>
