@@ -1,7 +1,7 @@
 // Aperçu autonome : profile/preview.html, clair et sombre, à la largeur du README GitHub
 import { readFile, writeFile } from 'node:fs/promises';
 const at = (p) => new URL(p, import.meta.url);
-const md = (await readFile(at('../README.md'), 'utf8')).replace(/<!--.*?-->\n/, '');
+const md = (await readFile(at('../README.md'), 'utf8')).replace(/\.svg\?v=\w+/g, '.svg').replace(/<!--.*?-->\n/, '');
 async function mode(m) {
   let out = md.replace(/<picture><source[^>]*>(<img[^>]*>)<\/picture>/g, '$1');
   for (const [, n] of out.matchAll(/src="profile\/cards\/([^"]+)-light\.svg"/g)) {

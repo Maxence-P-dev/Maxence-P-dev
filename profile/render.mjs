@@ -285,13 +285,16 @@ cfg.projects.forEach((pr) => { cards[`project-${pr.name}`] = project(pr); });
 links.forEach((l) => { cards[`link-${l.label.toLowerCase()}`] = link(l); });
 await rm(at('./cards/'), { recursive: true, force: true });
 await mkdir(at('./cards/'), { recursive: true });
-const alts = {};
+const alts = {}, versions = {};
 for (const [name, draw] of Object.entries(cards)) for (const mode of ['light', 'dark']) {
   const svg = await draw(cfg.palette[mode], mode === 'dark');
   alts[name] = svg.match(/aria-label="([^"]*)"/)[1];
+  versions[`${name}-${mode}`] = createHash('sha1').update(svg).digest('hex').slice(0, 8);
   await writeFile(at(`./cards/${name}-${mode}.svg`), svg);
 }
-const pic = (n, w) => `<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/${n}-dark.svg"><img src="profile/cards/${n}-light.svg" width="${w}" alt="${alts[n]}"></picture>`;
+// ?v=... change avec le dessin : le navigateur ne ressort jamais une ancienne image du cache
+const src = (f) => `profile/cards/${f}.svg?v=${versions[f]}`;
+const pic = (n, w) => `<picture><source media="(prefers-color-scheme: dark)" srcset="${src(`${n}-dark`)}"><img src="${src(`${n}-light`)}" width="${w}" alt="${alts[n]}"></picture>`;
 const a = (url, s) => `<a href="${esc(url)}">${s}</a>`;
 const pr = cfg.projects.map((x) => a(x.url ?? `https://github.com/${cfg.username}/${x.name}`, pic(`project-${x.name}`, '49%')));
 const pairs = []; for (let i = 0; i < pr.length; i += 2) pairs.push(pr.slice(i, i + 2).join('\n'));
