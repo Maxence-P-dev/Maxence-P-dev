@@ -13,7 +13,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg?v=8f023021"><img src="profile/cards/languages-light.svg?v=571da71b" width="49%" alt="Langages : JavaScript 78 %, CSS 19 %, HTML 2 %, Autres moins de 1 %"></picture>
 </p>
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg?v=672a308d"><img src="profile/cards/streak-light.svg?v=47ba4e96" width="100%" alt="32 contributions sur un an, série en cours 0 jour, plus longue série 2 jours"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg?v=346d0a44"><img src="profile/cards/streak-light.svg?v=055982ca" width="100%" alt="32 contributions sur un an, série en cours 0 jour, plus longue série 2 jours"></picture>
 </p>
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg?v=e2eb7060"><img src="profile/cards/projects-light.svg?v=ffecbe83" width="100%" alt="Projets"></picture>
